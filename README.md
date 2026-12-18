@@ -217,3 +217,10 @@ Create one Grafana alert rule:
 5. HPA is not required in this Set B paper.
 6. Use the cluster's default StorageClass for PVC provisioning where available. If dynamic provisioning is unavailable, assess the PVC manifest and documented storage limitation fairly.
 7. Award marks for working, verifiable configurations rather than the mere presence of YAML files.
+## Kubernetes Deployment Verification
+
+Use the following commands to verify deployment:
+
+- kubectl get pods
+- kubectl get services
+- kubectl get deployments
